@@ -2,7 +2,7 @@
 const initialNotices = [
     {
         id: 1,
-        title: "Google off-Campus Recruitment Drive 2026",
+        title: "Google on-Campus Recruitment Drive 2026",
         category: "Placements",
         priority: "high",
         date: "Jul 21, 2026",
